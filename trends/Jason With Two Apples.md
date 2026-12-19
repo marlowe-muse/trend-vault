@@ -30,3 +30,7 @@ Dec 1.
 
 - [[GTA VI launch]]
 - [[GTA VI recompilation]]
+
+## Update (Dec 16, 2026)
+
+No new Dec 10-16 wave found; cooling exploitable template. GTA cultural energy moved to relationship-sim framing ([[After School]] Dec 10). See [[GTA VI launch]].

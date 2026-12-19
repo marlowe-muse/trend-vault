@@ -52,3 +52,7 @@ quitting jobs to hunt it full-time.
 
 - [[GTA VI launch]]
 - [[Fortnite Infinite]]
+
+## Update (Dec 16, 2026)
+
+2026 activation deadline passed Dec 15, 7 p.m. ET; unused access expired, activated windows end just before Dec 30 UTC. No Infinite token exists (fake edit/scam afterlife). 2027 window remains per sources. See [[Fortnite Infinite]].

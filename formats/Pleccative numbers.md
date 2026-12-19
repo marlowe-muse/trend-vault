@@ -34,3 +34,7 @@ the week.
 ## Related notes
 
 - [[Jason With Two Apples]]
+
+## Update (Dec 16, 2026)
+
+Consolidated under [[Third Option Theory]] (umbrella name Dec 11, mock-textbook explainers Dec 15). Status crossing -> mainstream format.

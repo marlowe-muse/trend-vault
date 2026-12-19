@@ -14,7 +14,11 @@ Tracking the community effort to get Grand Theft Auto VI running on PC —
 both the true static recompilation project (Leonida) and the compatibility
 layers actually putting frames on screen.
 
-## Current status (Dec 9, 2026)
+## Current status (Dec 16, 2026)
+
+**Dec 15-16 fourth DMCA wave:** Take-Two notice Dec 15, processed Dec 16, blocked LarpCity (1,600+ forks), Foxhound (500+), VIctory-xmem (500+), ReVIctory (250+), Darner (200+) and smaller projects (~3,100+ forks; arithmetic total ~17,000 repos, no official cumulative count). VODKA unnamed, now leading still-public build (v0.7.5 Dec 15; PortWatch Lab ~93% RT-off ~34 reference fps, community estimate). Mandy resolved as removed (Dec 3 notice, README 404 Dec 4, still Removed Dec 16). No counter-notice restorations, no official PC announcement, no verified playable milestone. Leaderboard updated Dec 11: 92% on its own scale, led by blocked VIctory-NVIDIA. Warning unchanged: any GTA 6 PC download offer is empty/malware.
+
+### Prior status (Dec 9, 2026)
 
 **No playable recomp exists. Nothing legitimate to download.**
 
@@ -168,6 +172,7 @@ release or a verified full playthrough.
 
 ## Update log
 
+- 2026-12-16: Fourth DMCA wave (notice Dec 15, processed Dec 16) — LarpCity, Foxhound, ReVIctory, Darner, VIctory-xmem blocked, ~3,100+ forks, arithmetic total ~17,000 repos. VODKA leading public build. Mandy resolved removed. Leaderboard Dec 11 at 92% own-scale. No restorations, no PC announcement. Sources: windowsforum.com, gta6smash.com, vgtimes.com, leonidaportwatch.com, portwatch.online, gta6recomp.com.
 - 2026-12-09: Third DMCA wave Dec 3 — 10 notices, ~2,900–3,028 repos removed (XCL ~1,200, mandy ~1,200, OpenScarlett, ScarlettPort, TuxBox, Xbox2Windows, Street Trash 3 Dezombifier fan remake); total now ~13,800–13,900 repos. GitHub again found insufficient evidence for the anti-circumvention claim but acted on other copyright claims. No counter-notice restorations; only re-uploads. Mandy's public status unresolved after Dec 3. Foxhound 404'd Dec 5, back Dec 7, still most consistently public live build (Lab 15.7 fps). ReVIctory v0.9.0 (Dec 7) claims ~45 fps at 5K w/ RT; Lab measures 20.7 fps — conflict unresolved. New entrants: vodka (actiVIty #1, 84%), OceanDrive, Darner, Larp, Leila, SlaktarnVI — all self-reported. Leaderboard (Dec 4) stale; trackers now disagree sharply on scoring. Still nothing playable; no official PC announcement. Sources: sixstargames.com, pro-gamer.gg, leonidash.com, frameticker.com, gtahub.st, gtapcport.org, gta6recomp.com (Dec 4).
 - 2026-12-02: Second DMCA wave Dec 1 — 11 notices, ~7,800 repos removed (VIctory, VIctory-NVIDIA, ScarlettPort, Vice-Tay, Vilocity); GitHub found insufficient evidence for the anti-circumvention claim but upheld other copyright claims; counter-notices being filed. Survivors: Foxhound (now most advanced live build, v0.8.3 claims ~25 fps), VIctory-xmem (Linux, claims 2× FPS), ReVIctory, Mandy. Leaderboard (Nov 30) is stale — its #1/#2 are removed repos. Leonida Continued open-world claim now flagged as conflicting with the fork's own status table. Still nothing playable; no official PC announcement. Sources: XDA Developers, Notebookcheck, TweakTown (Dec 1–2); gta6recomp.com (Nov 30).
 - 2026-11-27: Leonida Continued (ubiquitarianism/leonida) reports first world frames on Nov 26 — see Current status. Still nothing playable; no independent verification yet.

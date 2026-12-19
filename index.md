@@ -66,8 +66,13 @@ map you can actually navigate.
 - [[Fortnite Infinite]] — launched Dec 5; token drops ended
 - [[Pleccative numbers]] — nonsense-taxonomy joke format
 - [[WhimZ]] — hopecore millennial optimism
+- [[Bucket]] — analog-object crossover, Dec 13-16
+- [[Third Option Theory]] — pleccative umbrella format
+- [[Meme hell]] — Garbage Day anti-mythologization frame
 
 ## Recently added
+
+- 2026-12-16: Dec 16 brief run — Bucket, Third Option Theory, Meme hell; Gouplomar cooling (no General IV found); Chuddite label-vs-behavior gap; BTC bounce failed (~$44.3K); Fortnite token 2026 window closed; GTA fourth DMCA wave Dec 15-16 (~17k repos arithmetic), VODKA leading public build, mandy resolved removed.
 
 - 2026-12-09: Dec 9 brief run — Chuddite Slopulism, December 2026 Bitcoin crash, Fortnite Infinite, Pleccative numbers; Gouplomar back to active; 4chan Predictor audit (later calls are forgeries); RSA rumor aftermath (NSA advisory, Big Tech joint statement); Succulent Chinese spy update (delayed 10-Q, Megaspeed indictment); Spotify Wrapped distrust debate; Fortnite token ended, fake-token rumor debunked; GTA tracker updated for the Dec 3 DMCA wave (~13,900 repos total).
 - 2026-12-02: Dec 2 brief run — RSA-2048 rumor, Spotify Wrapped 2026, O Algo Keys, Succulent Chinese spy, Jason With Two Apples, Vibecoder, AI as alien god, Gouplomar, 4chan Predictor, WhimZ, VIctory; source notes After School, Embedded, 8Ball. Iowa resolved (status dead); Fortnite token endgame; GTA tracker updated for the Dec 1 DMCA wave.

@@ -51,3 +51,7 @@ to ~$49,343 by Dec 9.
 - [[4chan Predictor]]
 - [[RSA-2048 rumor]]
 - [[Succulent Chinese spy]]
+
+## Update (Dec 16, 2026)
+
+Bounce failed: BTC ~$50,432 open Dec 10, closed ~$46,920, stabilized ~$47.6K Dec 11-13, slid to ~$44,281 Dec 16 despite ~$570.9M spot-ETF inflows week to Dec 11. Test: $44K hold vs Dec 5 low retest. See [[4chan Predictor]], [[RSA-2048 rumor]].

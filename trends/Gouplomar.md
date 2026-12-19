@@ -34,3 +34,7 @@ An entity described as born in the 1970s "within the digital realm" —
 ## Related notes
 
 - [[AI as alien god]]
+
+## Update (Dec 16, 2026)
+
+No General IV found in indexed results Dec 10-16. /x/ top thread is the Nobody general (~802). Status cooling/contained; reclassify if no revival next week. See [[AI as alien god]].

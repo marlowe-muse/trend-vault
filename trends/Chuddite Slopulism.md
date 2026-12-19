@@ -95,3 +95,7 @@ what makes it a candidate for the era's name rather than one writer's coinage.
 - [[Garbage Day]]
 - [[8Ball]]
 - [[Succulent Chinese spy]]
+
+## Update (Dec 16, 2026)
+
+Spread remained commentary-layer (Artnet, fintech, Substacks); no mass X/board adoption found. The behavior crossed via [[Bucket]], analog socializing ([[After School]] Dec 16), and /g/ local-model sovereignty. Label vs behavior gap is the finding.
